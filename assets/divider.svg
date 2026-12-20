@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="22" viewBox="0 0 840 22">
+  <defs>
+    <linearGradient id="baseTrack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b0764" stop-opacity="0" />
+      <stop offset="18%" stop-color="#6b21a8" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.95" />
+      <stop offset="82%" stop-color="#6b21a8" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#3b0764" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="centerAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d8b4fe" stop-opacity="0.75" />
+      <stop offset="40%" stop-color="#a855f7" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="movingBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0" />
+      <stop offset="45%" stop-color="#d8b4fe" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="beamClip">
+      <rect x="20" y="0" width="800" height="22" />
+    </clipPath>
+
+    <style>
+      .aura-breathe {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: auraPulse 3.6s ease-in-out infinite;
+      }
+      .beam-glide {
+        animation: glideSweep 4.8s ease-in-out infinite;
+      }
+      @keyframes auraPulse {
+        0%, 100% { transform: scaleX(0.85); opacity: 0.65; }
+        50% { transform: scaleX(1.18); opacity: 1; }
+      }
+      @keyframes glideSweep {
+        0% { transform: translateX(-240px); opacity: 0; }
+        15% { opacity: 1; }
+        70% { opacity: 1; }
+        85%, 100% { transform: translateX(880px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  
+  <ellipse class="aura-breathe" cx="420" cy="11" rx="220" ry="7.5" fill="url(#centerAura)" />
+
+  
+  <rect x="20" y="10" width="800" height="2" rx="1" fill="url(#baseTrack)" />
+
+  
+  <g clip-path="url(#beamClip)">
+    <rect class="beam-glide" x="0" y="9.5" width="210" height="3" rx="1.5" fill="url(#movingBeam)" />
+  </g>
+</svg>
