@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="34" viewBox="0 0 120 34">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140f22" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#d8b4fe" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="edgeGlint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e9d5ff" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#9333ea" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="iconGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="btnClip">
+      <rect x="1" y="1" width="118" height="32" rx="7" />
+    </clipPath>
+
+    <style>
+      .sheen-sweep { animation: sweep 4.6s ease-in-out infinite 0.7s; }
+      .edge-sweep { animation: edgeMove 4.6s ease-in-out infinite 0.7s; }
+      .icon-pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: iconBeat 4.6s ease-in-out infinite 0.7s;
+      }
+      .border-pulse { animation: borderGlow 4.6s ease-in-out infinite 0.7s; }
+
+      @keyframes sweep {
+        0% { transform: translateX(-80px) skewX(-22deg); opacity: 0; }
+        12% { opacity: 1; }
+        42% { transform: translateX(175px) skewX(-22deg); opacity: 0; }
+        100% { transform: translateX(175px) skewX(-22deg); opacity: 0; }
+      }
+      @keyframes edgeMove {
+        0% { transform: translateX(-70px); opacity: 0; }
+        10% { opacity: 1; }
+        42% { transform: translateX(150px); opacity: 0; }
+        100% { transform: translateX(150px); opacity: 0; }
+      }
+      @keyframes iconBeat {
+        0%, 100% { transform: scale(1); opacity: 0.78; }
+        22% { transform: scale(1.08); opacity: 1; }
+        45% { transform: scale(1); opacity: 0.82; }
+      }
+      @keyframes borderGlow {
+        0%, 100% { stroke: #4c1d95; }
+        22% { stroke: #a855f7; }
+        45% { stroke: #4c1d95; }
+      }
+    </style>
+  </defs>
+
+  <rect class="border-pulse" x="1" y="1" width="118" height="32" rx="7" fill="url(#bgGrad)" stroke="#4c1d95" stroke-width="1.2" />
+
+  <g clip-path="url(#btnClip)">
+    <rect class="sheen-sweep" x="0" y="0" width="54" height="34" fill="url(#sheen)" />
+    <rect class="edge-sweep" x="0" y="0.6" width="52" height="1.6" fill="url(#edgeGlint)" />
+  </g>
+
+  <g transform="translate(16, 9)">
+    <g class="icon-pulse" filter="url(#iconGlow)">
+      <path fill="#c084fc" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
+    </g>
+  </g>
+
+  <text x="42" y="21" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Consolas, &#39;Liberation Mono&#39;, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">GITHUB</text>
+</svg>
