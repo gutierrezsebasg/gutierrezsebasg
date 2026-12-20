@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="28" viewBox="0 0 840 28">
+  <defs>
+    <filter id="cGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .prompt-glow {
+        animation: promptPulse 2.8s ease-in-out infinite;
+      }
+      .cursor-block {
+        animation: cursorBlink 1.05s steps(1, end) infinite;
+      }
+      @keyframes promptPulse {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <text class="prompt-glow" x="2" y="19" fill="#a855f7" font-family="ui-monospace, SFMono-Regular, Consolas, &#39;Liberation Mono&#39;, Menlo, monospace" font-size="12.5" font-weight="600">&gt; 03 //</text>
+  <text x="72" y="19" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Consolas, &#39;Liberation Mono&#39;, Menlo, monospace" font-size="12.5" font-weight="500">S T A C K</text>
+  <rect class="cursor-block" x="153" y="7" width="7" height="14" rx="1.2" fill="#c084fc" filter="url(#cGlow)" />
+</svg>
