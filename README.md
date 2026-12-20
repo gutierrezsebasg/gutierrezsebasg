@@ -20,7 +20,6 @@ Mi objetivo profesional es desarrollarme en **TI y operaciones tecnológicas** m
 
 * **Sistemas, Linux y Redes (IT):** Administración de servicios en consola (`systemd`, `journalctl`, SSH), diagnóstico de puertos y conexiones (`ss`, `ip`), análisis de tráfico `.pcap` (`tcpdump` / Wireshark) y automatización de tareas con `Bash` y `Python`.
 * **Ciberseguridad Defensiva (SOC):** Triaje de alertas (VP/FP), correlación de logs en SIEM (`Wazuh`), firmas de detección en red (`Suricata`), reglas `Sigma`, contención con `iptables` y documentación bajo **NIST SP 800-61** y **MITRE ATT&CK**.
-* **Formación activa:** Cursando el **Google Cybersecurity Certificate** y resolviendo investigaciones prácticas en **Blue Team Labs Online (BTLO)**.
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
@@ -44,6 +43,58 @@ Mi objetivo profesional es desarrollarme en **TI y operaciones tecnológicas** m
   <img src="./assets/title-stack.svg" alt="Stack y herramientas" width="100%" />
 </p>
 
-* **Sistemas y redes:** `Linux (Kali Purple / Ubuntu)` · `Bash` · `Wireshark` · `tcpdump` · `iptables` · `SSH`
-* **Detección y monitoreo:** `Wazuh SIEM` · `Suricata IDS` · `Sigma` · `Splunk SPL`
-* **Programación y marcos:** `Python` · `Git` · `MITRE ATT&CK` · `NIST SP 800-61`
+**Sistemas, Linux y scripting**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,bash,py,git,github&theme=dark" height="36" alt="Linux, Kali Linux, Ubuntu, Bash, Python, Git y GitHub" />
+</p>
+
+<p align="left">
+  <kbd>systemd</kbd> <kbd>journalctl</kbd> <kbd>SSH</kbd> <kbd>iptables</kbd> <kbd>UFW</kbd> <kbd>TCP/IP</kbd>
+</p>
+
+**Detección, tráfico de red y operaciones SOC**
+
+<p align="left">
+  <kbd>Wazuh SIEM</kbd> <kbd>Suricata IDS</kbd> <kbd>Wireshark</kbd> <kbd>Tshark</kbd> <kbd>tcpdump</kbd> <kbd>Sigma</kbd> <kbd>Splunk SPL</kbd> <kbd>MITRE ATT&amp;CK</kbd> <kbd>NIST SP 800-61</kbd>
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
+
+<p align="left">
+  <img src="./assets/title-formacion.svg" alt="Formación y certificaciones" width="100%" />
+</p>
+
+* **Google Cybersecurity Professional Certificate (Coursera)** — *En curso* · Fundamentos de ciberseguridad, gestión de riesgos, redes, Linux, SQL y detección y respuesta ante incidentes.
+* **Laboratorio práctico en entorno virtualizado (Home Lab)** — *Activo* · Práctica continua en Linux (Kali Purple y Ubuntu Server) enfocada en análisis de logs, tráfico de red, hardening y automatización en Python y Bash.
+<!--
+* **Blue Team Labs Online (BTLO)** — *Práctica activa* · Resolución de investigaciones defensivas, análisis de logs y triaje SOC Nivel 1.
+-->
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/title-contacto.svg" alt="Contacto" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sebastian-gutierrezsg">
+    <img src="./assets/btn-linkedin.svg" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/gutierrezsebasg">
+    <img src="./assets/btn-github.svg" alt="GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Chile · UTC-3</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/divider-text.svg" alt="" width="100%" />
+</p>
